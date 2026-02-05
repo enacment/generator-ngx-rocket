@@ -72,15 +72,15 @@
     "lodash.upperfirst": "^4.3.1",
     "minimist": "^1.2.5",
     "replace-in-file": "^6.2.0",
-    "semver": "^7.3.5",
+    "semver": "^7.7.3",
     "update-notifier": "^5.1.0",
     "yeoman-environment": "^3.5.1"
   },
   "devDependencies": {
     "commitizen": "^4.2.4",
     "cz-conventional-changelog": "^3.3.0",
-    "semantic-release": "^19.0.2",
-    "semantic-release-npm-github": "^3.0.0",
+    "semantic-release": "^25.0.3",
+    "semantic-release-npm-github": "^6.0.0",
     "xo": "^0.51.0"
   },
   "engines": {
